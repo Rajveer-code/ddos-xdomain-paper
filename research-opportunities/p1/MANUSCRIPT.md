@@ -344,7 +344,7 @@ Three cheaper responses do not certify recall, for reasons Section 5.2 predicts 
 
 | response | labels | certifies recall? | why / what we found |
 |---|---|---|---|
-| Confidence monitors (ATC, drift) | 0 | no | score-only, so blind to a recall collapse; accepts 15.0% of unsafe configs |
+| Confidence monitors (ATC, drift) | 0 | no | score-only, so blind to a recall collapse; accepts an unsafe detector in 15.0% of configs |
 | Prediction-powered risk monitoring | a few | no | estimates a base-rate-weighted *overall* risk, which is itself recall-blind (error ≈ 0.09 while recall is 0 on the dangerous cell); pointed at recall it reduces to the labelled audit |
 | Threshold recalibration (benign-quantile) | 0 | no | label-free, so no recall guarantee; it only trades the operating point, and where ranking inverts it does not restore recall (P11) |
 | Conformal abstention (Ahmed et al. 2026) | 0 | not here | see below — an approximate reproduction did not separate dangerous from safe in our setting |

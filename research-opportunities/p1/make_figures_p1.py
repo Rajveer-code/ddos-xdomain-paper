@@ -83,17 +83,25 @@ def fig3_budget():
         return
     rows = json.loads(p.read_text())
     budgets = sorted(set(r["budget"] for r in rows))
-    fig, ax = plt.subplots(figsize=(6, 4))
-    combos = sorted(set((r["source"], r["model"]) for r in rows))
-    for i, (s, m) in enumerate(combos):
-        ys = [np.mean([r["hcmr"] for r in rows if r["source"] == s and r["model"] == m
-                       and r["budget"] == b]) for b in budgets]
-        ax.plot(budgets, ys, marker="o", color=OKABE[i % len(OKABE)],
-                label=f"{s.split('_')[1]}/{m[:5]}")
-    ax.set_xlabel("score-only query budget per flow"); ax.set_ylabel("HCMR")
-    ax.set_ylim(0, 1.0); ax.set_title("HCMR is flat in query budget: the margin, not search, is the lever")
-    ax.legend(fontsize=7, ncol=2)
-    fig.tight_layout(); fig.savefig(OUT / "fig3_hcmr_vs_budget.png"); plt.close(fig)
+    sources = [("nf_unsw_nb15", "UNSW-NB15 → CSE-CIC"), ("nf_bot_iot", "BoT-IoT → CSE-CIC")]
+    models = [("LightGBM", "LightGBM", "o"), ("LogisticRegression", "Logistic regression", "s"),
+              ("RandomForest", "Random forest", "^"), ("XGBoost", "XGBoost", "D")]
+    means = {(s, m, b): np.mean([r["hcmr"] for r in rows if r["source"] == s and r["model"] == m
+                                 and r["budget"] == b])
+             for s, _ in sources for m, _, _ in models for b in budgets}
+    fig, axes = plt.subplots(1, 2, figsize=(7.6, 4.0), sharey=True)
+    for ax, (s, title) in zip(axes, sources):
+        for i, (m, name, marker) in enumerate(models):
+            ax.plot(budgets, [means[s, m, b] for b in budgets], color=OKABE[i], marker=marker,
+                    markersize=7, linewidth=2, markeredgecolor="white", markeredgewidth=0.8, label=name)
+        ax.set_title(title, fontsize=11); ax.set_xticks(budgets); ax.set_ylim(0, 1.0)
+        ax.set_xlabel("score-only queries per flow")
+    unsw = [v for (s, _, _), v in means.items() if s == "nf_unsw_nb15"]
+    axes[0].text(125, 0.79, f"all four models overlap\n({min(unsw):.2f} to {max(unsw):.2f})",
+                 ha="center", va="center", fontsize=9)
+    axes[0].set_ylabel("high-confidence-miss rate (HCMR)")
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=4, frameon=False, fontsize=9.5)
+    fig.tight_layout(rect=(0, 0.07, 1, 1)); fig.savefig(OUT / "fig3_hcmr_vs_budget.png"); plt.close(fig)
 
 
 def fig4_margin():

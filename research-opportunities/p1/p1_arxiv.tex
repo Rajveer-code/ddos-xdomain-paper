@@ -106,7 +106,7 @@ BoT-IoT & RandForest & 0.904 & 0.144 & 0.024 & 0.219 [0.200, 0.239] & $+0.195$ &
 \end{tabular}
 \end{table}
 
-The search's own contribution is $\text{lift} = \text{HCMR} - \text{proj}$: $+0.607, +0.551, +0.251, +0.242, +0.232, +0.226, +0.195, +0.001$ across the cells. It buys high-confidence misses where the detector still has room (both LightGBM cells, $+0.607$ and $+0.232$; XGBoost, $+0.551$) and essentially nothing where the detector is already saturated (BoT-IoT/LogReg, $+0.001$, latent 0.999). One model resists: on BoT-IoT$\to$CSE-CIC, \textbf{RandomForest holds the searched rate to 0.219} (latent 0.144), because its coarse probabilities keep most feasible flows below the high-confidence threshold.
+The search's own contribution is $\text{lift} = \text{HCMR} - \text{proj}$: $+0.607$, $+0.551$, $+0.251$, $+0.242$, $+0.232$, $+0.226$, $+0.195$, $+0.001$ across the cells. It buys high-confidence misses where the detector still has room (both LightGBM cells, $+0.607$ and $+0.232$; XGBoost, $+0.551$) and essentially nothing where the detector is already saturated (BoT-IoT/LogReg, $+0.001$, latent 0.999). One model resists: on BoT-IoT$\to$CSE-CIC, \textbf{RandomForest holds the searched rate to 0.219} (latent 0.144), because its coarse probabilities keep most feasible flows below the high-confidence threshold.
 
 The effort splits into two regimes (the Pdrop column). On the saturated cells the per-flow drop in $P(\text{attack})$ is tiny ($\le 0.062$)---latent exposure, not search, does the work. On the two BoT-IoT headroom cells the drop is large (0.482 and 0.501) and the search does real work. The stronger worst-case search adds $\le 0.012$ on the saturated cells but up to $+0.047$ (XGBoost) and $+0.049$ (RandomForest) on the headroom cells. Query budget behaves the same way (Figure~\ref{fig:3}): more queries help on BoT-IoT/LightGBM (0.685 at 50 queries, 0.889 at 200) and XGBoost (0.697$\to$0.851), do nothing for the saturated LogisticRegression (flat at 0.902), and never lift RandomForest far (0.136$\to$0.219). Figure~\ref{fig:4} shows the mechanism: the search slides the benign-confidence distribution across the auto-accept line.
 
@@ -138,7 +138,7 @@ Three cheaper responses do not certify recall, for reasons Section~\ref{sec:blin
 \toprule
 response & labels & certifies? & why / what we found \\
 \midrule
-Confidence monitors (ATC, drift) & 0 & no & score-only, so blind to a recall collapse; accepts 15.0\% of unsafe configs \\
+Confidence monitors (ATC, drift) & 0 & no & score-only, so blind to a recall collapse; accepts an unsafe detector in 15.0\% of configs \\
 Prediction-powered risk monitoring & a few & no & estimates a base-rate-weighted \emph{overall} risk, itself recall-blind (error $\approx 0.09$ while recall is 0 on the dangerous cell); pointed at recall it reduces to the labelled audit \\
 Threshold recalibration (benign-quantile) & 0 & no & label-free, no recall guarantee; only trades the operating point, and where ranking inverts it does not restore recall~\cite{p11} \\
 Conformal abstention (Ahmed et al.\ 2026) & 0 & not here & an approximate reproduction did not separate dangerous from safe in our setting (see below) \\
@@ -187,7 +187,7 @@ Every figure and table regenerates from a JSON result file in the released repos
 \begin{figure}[htbp]\centering\includegraphics[width=.95\linewidth]{fig2_monitor_alarm_heatmap.png}
 \caption{ATC / confidence-drift alarm (1 = fires). Silent only on BoT-IoT$\to$CSE-CIC / LogisticRegression---the cell where the detector is already fully exposed.}\label{fig:2}\end{figure}
 
-\begin{figure}[htbp]\centering\includegraphics[width=.75\linewidth]{fig3_hcmr_vs_budget.png}
+\begin{figure}[htbp]\centering\includegraphics[width=.95\linewidth]{fig3_hcmr_vs_budget.png}
 \caption{High-confidence-miss rate vs query budget. More queries help only where the detector has room.}\label{fig:3}\end{figure}
 
 \begin{figure}[htbp]\centering\includegraphics[width=.75\linewidth]{fig4_confidence_margin.png}
