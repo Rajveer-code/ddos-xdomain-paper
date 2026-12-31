@@ -7,7 +7,6 @@ State lives here, not in chat. Any model should resume from this file alone.
 - Pre-registration (frozen choices + dated amendments): `research-opportunities/p1/PREREGISTRATION.md`
 - Paper draft: `research-opportunities/p1/PAPER_DRAFT.md`
 - Keyed numbers: `results/p1/summary_p1.json`; verifier `check_numbers_p1.py` (PASS, 19 keys).
-- SOP deliverables: `research-opportunities/p1/SOP_SENTENCE.md`
 
 ## Code (all under research-opportunities/p1/, reuses src/)
 `constraints.py` (feasible/project/bounds) · `p1common.py` (memory-bounded loader + leakage-safe
@@ -64,9 +63,8 @@ Reason (ties to P11): the low-controllability features do not transfer across in
 testbeds, so a source-fitted monitor on them cannot separate adversarial target flows from
 benign target traffic. Reported as the result, per Gate 4's negative branch.
 
-### Phase 5 — write-up + verifier + SOP — DONE
-`PAPER_DRAFT.md` (pilot-labelled, numbers pinned); `check_numbers_p1.py` PASS; SOP sentence
-updated to the honest positive-with-caveat world.
+### Phase 5 — write-up + verifier — DONE
+`PAPER_DRAFT.md` (pilot-labelled, numbers pinned); `check_numbers_p1.py` PASS.
 
 ## Deviations ruled & ledgered (also in PREREGISTRATION §8)
 1. **Memory loader.** On this 16 GB machine (~1.5 GB free under load) `get_domain` OOMs on the
@@ -140,7 +138,7 @@ Title retired overclaim -> "A Shift Alarm Is Not a Safety Certificate". Added re
 Sequential recall audit (riskgate.py, Bonferroni-CP checkpoints): mean 39 labels / median 10 to a decision at the same 0.94 coverage as fixed k=250. MANUSCRIPT 5.6 baseline table: confidence monitors, PPRM-style risk monitoring, and threshold recalibration all fail to certify recall (4.5 explains why); only the labelled audit does. Novelty kept honest (audit is textbook; theorem+budget is the contribution). Stratified: no first-order gain on a single attack population, noted not oversold. check_numbers 42/42. Pushed 91de54c. 20 commits.
 
 ### Validation pass (2026-10-23) — decision NARROW
-2nd review -> validated the gate. Theorem NOT novel (Ahmed et al. Props 1-2 credited, 4.5 de-claimed). Audit samples known ATTACK flows (attack-reference; passive cost ~k/pi stated; riskgate_realistic.py). 0.03% = empirical frequency, not guarantee. Conformal-abstention drift alarm acknowledged, untested. Surviving contribution = adversarial+cross-testbed+constraint measurement + model-dependence + cost-of-certification. DECISION.md addendum. Abstract/SOP de-claimed. check_numbers 42/42. Pushed 08d809e.
+2nd review -> validated the gate. Theorem NOT novel (Ahmed et al. Props 1-2 credited, 4.5 de-claimed). Audit samples known ATTACK flows (attack-reference; passive cost ~k/pi stated; riskgate_realistic.py). 0.03% = empirical frequency, not guarantee. Conformal-abstention drift alarm acknowledged, untested. Surviving contribution = adversarial+cross-testbed+constraint measurement + model-dependence + cost-of-certification. DECISION.md addendum. Abstract de-claimed. check_numbers 42/42. Pushed 08d809e.
 
 ### Final validation (2026-10-23) — decision NARROW, STOP
-Two pre-declared checks run. Check 1 conformal abstention (approx): non-specific (0.92 safe vs 0.84 unsafe), silent on 75% of dangerous cells -> fails usefulness criterion. Check 2 passive audit: expensive/infeasible at low base rate; 10 attacks escalate unsafe but certify-safe needs 9/10. DECISION.md FINAL DECISION=NARROW with safe SOP wording + do-not-claim list. No correctness problem. check_numbers 44/44. Pushed 07865c3, 25 commits. Per instruction: stop, no further work unless a correctness problem appears.
+Two pre-declared checks run. Check 1 conformal abstention (approx): non-specific (0.92 safe vs 0.84 unsafe), silent on 75% of dangerous cells -> fails usefulness criterion. Check 2 passive audit: expensive/infeasible at low base rate; 10 attacks escalate unsafe but certify-safe needs 9/10. DECISION.md FINAL DECISION=NARROW. No correctness problem. check_numbers 44/44. Pushed 07865c3, 25 commits. Per instruction: stop, no further work unless a correctness problem appears.

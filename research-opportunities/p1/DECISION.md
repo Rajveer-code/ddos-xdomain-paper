@@ -34,24 +34,6 @@ guarantee.
 wire-realizability (feature-space only; cf. PLAA/PAVE); DoS families beyond volumetric; independence
 across the correlated 12×4×5 design.
 
-### Safe wording for the SOP (use verbatim or close)
-
-> Building on prior evidence that label-free confidence monitors can misjudge a drifted intrusion
-> detector, I asked whether an adversary constrained to traffic-plausible changes could *deliberately*
-> exploit that blind spot after a detector moves to an independently built network. Across the
-> NetFlow v2 quartet I found that it can — in roughly half of successful evasions the confidence
-> monitors stay silent — that the effect is sharply model-dependent, that the obvious responder-side
-> defence does not transfer, and that none of the label-free signals I tested specifically flags the
-> dangerous cases, so certifying that the detector still catches attacks requires a small labelled
-> audit whose cost I quantify. This is the security instance of the question running through my work
-> — when does a reported evaluation metric license the decision made from it? — alongside
-> cross-network clinical AUC (P9), subgroup-versus-pooled screening (P06b), leaderboard verifiers
-> (P14), and cross-network detection failure (P11).
-
-Do **not** write, in the SOP: that you proved a new theorem; that you built a novel monitor or gate;
-that a 10-flow audit certifies safety; or that label-free monitoring is universally blind. Those are
-either prior work or unsupported.
-
 ---
 
 # PRE-DECLARED PROTOCOL for the final two checks (2026-10-23, before running)
@@ -107,7 +89,7 @@ blind spot across the independent-testbed quartet; the model-dependence spectrum
 resists); the honest latent-vs-adversarial decomposition; the negative defence; and the honest
 cost-of-certification accounting. NOT ours: the blindness proposition (Ahmed et al.), the audit mechanism
 (PPRM / RiskGate-IDS / Podkopaev–Ramdas), or any claim that a drift alarm cannot exist. The paper is
-honest and SOP-relevant at this scope; it is not a theorem paper and must not be sold as one.
+honest at this scope; it is not a theorem paper and must not be sold as one.
 
 ---
 
@@ -194,11 +176,4 @@ the budget. It also connects to P11 (F7: ten labelled target flows beat every ze
 - **Risk:** correlated-observation inflation of the 240 count. **Mitigation:** report per-pair and
   per-model breakdowns (already have) and state the dependence explicitly.
 - **Fallback:** if the gate adds nothing over citing PPRM, the paper is still the theorem +
-  generality measurement + honest negative defence — publishable and SOP-relevant on its own.
-
-## SOP effect
-
-This completes the arc: P9/P06b/P14/P11 each found a metric that does not license its decision; P-1
-proves *why* one such metric (label-free confidence) cannot, and measures what evidence does. The
-research identity sharpens to: *when does an evaluation license a deployment decision, and what is
-the minimal evidence that restores it?*
+  generality measurement + honest negative defence — publishable on its own.

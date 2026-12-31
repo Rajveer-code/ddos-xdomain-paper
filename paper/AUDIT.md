@@ -34,32 +34,10 @@ currently defended with an interval. Fix those four things and this is a credibl
 notebook could ever have been, and its findings are not replaceable by a follow-up.
 
 **Publication strategy.** arXiv preprint immediately after the fixes, then submit to *Computers &
-Security*. Do not chase a conference for speed: "under review at Computers & Security" plus a
-citable preprint is listable on Fall-2027 applications and costs nothing.
+Security*. Do not chase a conference for speed.
 
 **Timeline headline: Moderate, and it fits.** COSE first decisions typically run 2–4 months.
-Submitting mid-September 2026 puts a first decision around November–January. Even a Major Revision
-verdict leaves "under review" listable in the Nov–Dec 2026 window, and the preprint is listable from
-the day it posts.
-
-**Professor Perspective.** A faculty member skimming this CV sees an applicant who ran a 240-cell
-transfer study single-handed, pre-specified a hypothesis, watched it fail, and published the failure
-with the effect size attached. That reads as maturity, not weakness. The visible risk is the reverse:
-a reviewer who thinks the author over-claims from four testbeds and twelve ordered pairs.
-
-**Research Identity.** Empirical-audit / evaluation-methodology researcher. Coherent with the
-existing fairness-audit and benchmark work; this is the same instinct applied to network security.
-
-### Admissions ROI
-
-| dimension | /10 | reason |
-|---|---:|---|
-| Research quality | 8 | Real findings, honest negative results, verified reproducibility |
-| Publication prestige | 7 | COSE is Q1 and well-regarded, but not a top-4 security venue |
-| Timeline feasibility | 8 | Preprint immediately; "under review" listable by Nov–Dec 2026 |
-| Admissions impact | 6 | For course-based MS, research helps but letters and grades outrank it |
-| Time investment | 7 | Most of the cost is already sunk; ~20 hours to submittable |
-| **Overall ROI** | **7** | Worth finishing. Not worth a third follow-on paper of the same kind |
+Submitting mid-September 2026 puts a first decision around November–January.
 
 ### Reviewer Scorecard
 
@@ -161,14 +139,14 @@ refutation (MAJOR-4). It converts the paper's most attackable sentence into its 
 
 ## PART VI — WHERE TO SUBMIT (free-first; verified 2026-08-15)
 
-| venue | type | cost to author | fit | odds | timeline | listable by Nov–Dec 2026 |
-|---|---|---|---|---|---|---|
-| **Computers & Security** (Elsevier) | Q1 journal | **Free** (subscription route; OA optional at USD 3190) | Excellent | Moderate | 2–4 mo to first decision | Yes, as "under review" |
-| **IEEE TNSM** | Q1 journal | Free (non-OA) | Good | Moderate | 3–6 mo | Yes, as "under review" |
-| arXiv cs.CR | preprint | Free | n/a | n/a | Days | **Yes, citable immediately** |
-| WTMC @ EuroS&P 2027 | workshop | Free to submit; registration payable | Excellent | Strong | CFP ~Feb–Mar 2027 | No |
-| USENIX CSET 2027 | workshop | Free to submit; registration payable | Excellent | Strong | ~Apr–May 2027 | No |
-| RAID 2027 | top-tier conf | Free to submit; registration payable | Good | Long-shot | ~Apr 2027 | No |
+| venue | type | cost to author | fit | odds | timeline |
+|---|---|---|---|---|---|
+| **Computers & Security** (Elsevier) | Q1 journal | **Free** (subscription route; OA optional at USD 3190) | Excellent | Moderate | 2–4 mo to first decision |
+| **IEEE TNSM** | Q1 journal | Free (non-OA) | Good | Moderate | 3–6 mo |
+| arXiv cs.CR | preprint | Free | n/a | n/a | Days |
+| WTMC @ EuroS&P 2027 | workshop | Free to submit; registration payable | Excellent | Strong | CFP ~Feb–Mar 2027 |
+| USENIX CSET 2027 | workshop | Free to submit; registration payable | Excellent | Strong | ~Apr–May 2027 |
+| RAID 2027 | top-tier conf | Free to submit; registration payable | Good | Long-shot | ~Apr 2027 |
 
 **Recommendation:** arXiv now, COSE as first submission. WTMC 2027 is the natural home if COSE
 rejects, and the paper would be competitive there.
@@ -182,27 +160,25 @@ subscription route and arXiv are genuinely zero-cost.
 
 ### Prioritised actions
 
-| # | action | effort | Δ publication probability | Δ admissions value |
-|---|---|---|---:|---:|
-| 1 | Bibliography (BLOCKER-1) | 2 h | +0.55 | — |
-| 2 | Embed figures with captions (BLOCKER-2) | 1 h | +0.10 | — |
-| 3 | "Pre-registered" → "pre-specified" + commit reference (BLOCKER-3) | 10 min | +0.05 | +high (integrity) |
-| 4 | CI on the capacity refutation (MAJOR-4) | 2 h | +0.15 | — |
-| 5 | Expand Related Work and §4.1–4.3 (MAJOR-5) | 6 h | +0.10 | — |
-| 6 | Moderate §4.5 claims to n=12 | 30 min | +0.05 | — |
-| 7 | Benign-pool contamination sensitivity (Reviewer C) | 3 h | +0.05 | — |
+| # | action | effort | Δ publication probability |
+|---|---|---|---:|
+| 1 | Bibliography (BLOCKER-1) | 2 h | +0.55 |
+| 2 | Embed figures with captions (BLOCKER-2) | 1 h | +0.10 |
+| 3 | "Pre-registered" → "pre-specified" + commit reference (BLOCKER-3) | 10 min | +0.05 |
+| 4 | CI on the capacity refutation (MAJOR-4) | 2 h | +0.15 |
+| 5 | Expand Related Work and §4.1–4.3 (MAJOR-5) | 6 h | +0.10 |
+| 6 | Moderate §4.5 claims to n=12 | 30 min | +0.05 |
+| 7 | Benign-pool contamination sensitivity (Reviewer C) | 3 h | +0.05 |
 
 ### Research investment decision
 
 **Spend ~20 more hours here, then stop.** Items 1–6 make this a credible Q1 submission. Item 7 is
-worth doing only if a reviewer asks. A third paper in this line would hit diminishing returns for
-course-based MS admission, where letters and coursework outrank paper count.
+worth doing only if a reviewer asks.
 
 ### Dated plan
 
 - **16–18 Aug** — items 1–4 (blockers plus the interval)
 - **19–22 Aug** — item 5 (expansion), item 6 (claim moderation)
 - **23 Aug** — full read-through, `check_numbers.py`, figure inspection
-- **25 Aug** — arXiv preprint posted, listable from this date
+- **25 Aug** — arXiv preprint posted
 - **early Sept** — submit to Computers & Security
-- **Nov–Dec 2026** — CV lists preprint + "under review at Computers & Security"

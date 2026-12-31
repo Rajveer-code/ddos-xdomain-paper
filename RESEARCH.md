@@ -3,7 +3,6 @@
 **Date:** 2026-08-15
 **Artifact reviewed:** `C:\Users\Asus\Downloads\CrossDataset_DDoS_Colab (2).ipynb` (41 cells)
 **Author:** Rajveer Singh Pall (sole author)
-**Clock:** acceptances needed before Nov–Dec 2026 (Fall-2027 US MS applications)
 
 ---
 
@@ -56,7 +55,7 @@ You asked for a conference that costs nothing. State of the world:
 | **Publishing in a journal** | **Genuinely free** if you take the subscription (non-open-access) route. Verified: Elsevier *Computers & Security* charges **no APC** under the subscription model; open access is optional at USD 3190. Same structure for *Computer Networks*, *JISA*, IEEE Transactions (TNSM/TIFS/TDSC). |
 | **arXiv preprint** | Free, immediate, timestamps priority. Do this regardless. |
 
-So: **there is no free conference.** Anyone telling you otherwise is describing a predatory venue that charges an APC instead, which is worse for admissions than no paper at all.
+So: **there is no free conference.** Anyone telling you otherwise is describing a predatory venue that charges an APC instead, which is worse than no paper at all.
 
 Two viable zero-rupee paths:
 1. **No-APC journal** (Computers & Security / IEEE TNSM) + arXiv preprint. Cost: ₹0. Cost in time: 3–6 months to first decision.
@@ -66,14 +65,14 @@ Two viable zero-rupee paths:
 
 ## 3. Recommended venue portfolio
 
-Ranked for: renown × acceptance probability × cost × fits the Nov–Dec 2026 clock.
+Ranked for: renown × acceptance probability × cost × timing.
 
 ### Tier 1 — the two moves to actually make
 
 **1a. COMSNETS 2027 — 19th Int'l Conf. on Communication Systems & Networks**
 - Bengaluru, India, **5–9 Jan 2027**. Paper deadline **31 Aug 2026** (16 days from today). 8 pages incl. figures/tables, EDAS. `[VERIFY on comsnets.org — the CFP page is JS-rendered and did not fetch cleanly]`
 - IEEE proceedings, IEEE Xplore indexed, genuinely well-regarded in networking, runs since 2009.
-- **Why it is the best conference fit for you specifically:** domestic registration, negligible travel cost from India, an explicit Travel Grants programme, notification lands ~Oct–Nov 2026 → **before your application deadline**.
+- **Why it is the best conference fit:** domestic registration, negligible travel cost from India, an explicit Travel Grants programme, notification lands ~Oct–Nov 2026.
 - Also has a workshop track (incl. a security/privacy workshop) with later deadlines and higher acceptance if the main track misses.
 - Risk: 16 days. Only viable with a scoped contribution (see §5 Option 1).
 
@@ -93,14 +92,14 @@ Ranked for: renown × acceptance probability × cost × fits the Nov–Dec 2026 
 | **MLCS @ ECML-PKDD** (Workshop on ML for CyberSecurity, 8th edition) | Good. High acceptance, Springer proceedings | ~Jun 2027 `[VERIFY]` |
 | **RAID** (Int'l Symposium on Research in Attacks, Intrusions and Defenses) | The natural top-tier home. RAID 2026 deadline was 16 Apr 2026; RAID 2027 ~Apr 2027 | Hard. Aim here only with the full §4 Tier-B contribution |
 
-### Tier 3 — fits the clock but weak topical fit
+### Tier 3 — good timing but weak topical fit
 
 - **IEEE BigData 2026** — deadline **21 Aug 2026**, notification **24 Oct 2026**, Phoenix AZ, 14–17 Dec 2026. Timing is ideal; topical fit is poor (it is a big-data venue, not a security venue) and registration is expensive US-based. Only worth it if COMSNETS is missed.
 
 ### Explicitly NOT recommended
 
 - **NeurIPS 2026 workshops.** I pulled the full accepted list (102 workshops, announced 10 Aug 2026). Every single one is LLM / foundation-model / agent / multimodal oriented. **There is no workshop where a tabular flow-based DDoS detector belongs.** Do not waste a submission.
-- **ICLR 2027** (deadline 24 Sep 2026) — notification Jan 2027, after your clock, and the ML-methods bar for a tabular gradient-boosting study is not clearable.
+- **ICLR 2027** (deadline 24 Sep 2026) — notification Jan 2027, and the ML-methods bar for a tabular gradient-boosting study is not clearable.
 - Anything charging an APC to publish.
 
 ---
@@ -198,7 +197,7 @@ Baselines: CORAL, DANN. Note these are **baselines, not your novelty** — domai
 
 ## 5. Two plans
 
-### Option 1 — aggressive, hits the clock
+### Option 1 — aggressive
 Target **COMSNETS 2027**, deadline **31 Aug 2026**, 8 pages.
 Scope: **A1 + A2 + A5 + A6 + B1**, with C2 and C4.
 - Aug 16–19: real run, CIC pair + NetFlow-v2 quartet (A1, A2)

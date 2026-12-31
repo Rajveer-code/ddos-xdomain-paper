@@ -34,8 +34,7 @@ Three rules hold throughout, and they override any instinct to make the result l
    are fixed in Phase 0 and committed, before the main experiment runs.
 
 Deliverables, in priority order: (a) a committed pre-registration; (b) a reproducible pilot with
-one honest headline number; (c) a short paper draft; (d) three SOP-ready sentences (Section 8). If
-time runs out, (a)+(b)+(d) alone are a success — they are what the SOP needs.
+one honest headline number; (c) a short paper draft. If time runs out, (a)+(b) alone are a success.
 
 ---
 
@@ -340,38 +339,7 @@ portfolio is built on.
 
 ---
 
-## 8. SOP workstream (runs in parallel, independent of the result)
-
-The SOP does not need the paper finished. It needs an honest, specific sentence and a verifiable
-preprint link for P11. Produce these regardless of how Phases 3–4 turn out.
-
-- **After Phase 0:** SOP sentence form — *"For my thesis I am investigating whether an adaptive
-  adversary, constrained to traffic-plausible changes, can drive malicious flows into the
-  high-confidence region where label-free monitors stay silent after cross-network transfer, and
-  whether watching the features the adversary cannot freely set restores the warning."* Phrased as a
-  question under investigation, never as a completed result.
-- **After Phase 3 (whichever world):**
-  - positive: *"In preliminary work, an adversary limited to [stated capability] produced
-    high-confidence misses in X% of transferred attack flows while ATC continued to report normal
-    accuracy; monitoring the low-controllability features reduced this to Y% at a Z% review-burden
-    cost."*
-  - negative: *"In preliminary work I found that under traffic-plausible constraints the monitored
-    detector resisted high-confidence evasion, which sharpens rather than weakens the open question
-    of what a realistic adversary can achieve."*
-- **Faculty framing (verified this session):** David Inouye (Purdue ECE) works explicitly on
-  explaining/localizing distribution shift — the natural methodological complement, and the only
-  distance-based signal that carried any warning in P11 was the largest single-feature shift, which
-  is his territory. Ruqi Zhang (uncertainty) is a complement on the confidence signal. Confirm
-  Inouye can advise a CS-department thesis before naming him as a committee hook; name Saparov only
-  if a specific current paper supports it. Add a security advisor (Bertino's group published on
-  concept drift in malware detection, NDSS 2025; Li/Zhang co-advise AI-security students) — a
-  cross-network-security thesis needs one.
-- **Non-project SOP fixes that outrank the project** (do these first): resolve P11 authorship (CV
-  says sole author, ~16 outreach drafts credit Dr. Yadav, the 2026-10-07 decision added him, the
-  manuscript still lists one author — make all four agree before anything ships); post P11 to arXiv
-  (~10 Nov) so the security paragraph is verifiable; if P06b is accepted at ML4H (decision due
-  ~2026-10-22) upgrade every profile the same day; do not let any of this cost GRE prep before
-  2026-11-20.
+## 8. (Removed: personal notes, not part of the study)
 
 ---
 
@@ -381,8 +349,8 @@ If P-1 fails its novelty gate or collapses to an uninteresting negative, switch 
 residual-vulnerability estimator from `REPORT.md` / `pilots/`: estimate how much of an attack
 surface a finite red-team missed, under a declared exchangeable attack distribution, separating
 defenses that make vulnerabilities *rarer* from those that make them *fewer*. It is the stronger
-standalone method (no prior estimator found in this session's searches) but sits off the SOP's
-security thesis and needs new exchangeable-draw data, so it is the fallback, not the lead. Its
+standalone method (no prior estimator found in this session's searches) but sits outside this
+project's security focus and needs new exchangeable-draw data, so it is the fallback, not the lead. Its
 pre-registered pilot plan already exists in `pilots/PILOT_PLAN.md`; its go/no-go is in `REPORT.md`
 §10.12. Do not pursue both as separate papers — one finished contribution beats two half ones.
 
@@ -395,19 +363,12 @@ pipeline in ~3 h; the attack search is the new cost and is embarrassingly parall
 fits on CPU. GPU is not needed for P-1 (it is needed for the fallback). No paid API, no cloud, no
 restricted data.
 
-Calendar, against the fixed constraints (GRE retake 2026-11-20; first US deadlines 2026-12-01/04):
-- **Now → 2026-11-20:** GRE is the priority. On P-1, do only Phase 0 (literature + pre-registration)
-  in spare time — it is reading and writing, low-risk, and it is what the SOP sentence needs.
+Calendar:
+- **Now → 2026-11-20:** Phase 0 only (literature + pre-registration).
 - **2026-11-21 → 2026-11-30:** Phases 1–3 (constraints, monitor battery, attack). Target one honest
-  HCMR number with CIs by ~2026-11-27. This is the SOP-grade pilot.
-- **2026-12-01 → mid-December:** applications go out describing P-1 as a *proposed thesis with a
-  preliminary result*, never as a finished paper.
+  HCMR number with CIs by ~2026-11-27.
 - **December → February:** Phase 4 (defense), Phase 1-R (optional wire check), Phase 5 (write-up),
   preprint if the result holds.
-
-A preprint cannot be peer-reviewed before the deadlines, so its application value is the specific,
-checkable SOP sentence plus a public repo — not a publication claim. Protect the GRE, the LORs, and
-P11's arXiv posting ahead of it.
 
 ---
 
