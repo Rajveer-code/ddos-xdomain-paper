@@ -93,15 +93,6 @@ habit of pre-specifying and reporting null results (P11 F2, P06b corrections), a
 ranking-versus-threshold lens (P11) all transfer. The AgentDojo/JailbreakBench loaders and estimator
 code written for the pilots are the starting codebase.
 
-**Status discrepancies to fix before applications** (they are small, but admissions readers check):
-
-- The IndiaFinBench Hugging Face Space header says "EMNLP 2026"; your site and the `TRUTH.md`
-  convention say arXiv preprint. If it was not accepted at EMNLP, change the Space header.
-- Your site describes IndiaFinBench's human study as 180 items (κ 0.645); the arXiv abstract
-  describes 60 items (κ 0.611). Probably a version difference; make them agree or name the version.
-- The P9 IEEE Xplore DOI could not be confirmed from here. Check that the DOI resolves before
-  listing it as the primary link.
-
 ---
 
 ## 3. What the field looks like (nine directions)
@@ -455,26 +446,7 @@ sandwich defense is omitted from the table: with 48 baseline breaches its interv
 
 ---
 
-## 9. Admissions relevance
-
-What F1, completed, would show a committee and a prospective advisor:
-
-- **Problem formulation.** A new estimand for a question the field asks informally ("did we test enough?").
-- **Mathematical depth.** Identification arguments and estimator theory drawn from ecology and
-  survival analysis, adapted to stochastic, judged, templated attacks.
-- **Experimental discipline.** A pre-specified pilot that falsified the broad claim, reported as
-  such, and a narrowed claim tested prospectively. This is the strongest single signal of research
-  maturity you can give, and your record already shows the habit (P11's unsupported hypothesis,
-  P06b's corrections).
-- **Literature command.** Positioned against fuzzing statistics, scaling-law work and the 2026
-  agent-security evaluation papers.
-- **Ownership.** Sole-author method and code, released.
-- **Fit.** AI security groups that build and break agent defenses (the AgentDojo and
-  adaptive-attack lines) and software-security groups that study testing statistics (the STADS line)
-  meet in this paper. Name specific faculty only after reading their recent work.
-
-Coherence: P9 → P06b → P14 → P11 measured where evaluations mislead; F1 is the first paper that
-says how much an evaluation can *certify*. That is a natural next step, not a forced one.
+## 9. What can be claimed
 
 **What can honestly be claimed before December 2026.** A preprint with the estimand, the
 identification results, the retrospective pilots (including the failed pre-specified test), and a
@@ -553,7 +525,7 @@ heterogeneity instead of hiding it.
 - **ICML 2027 / NeurIPS 2027 Evaluations & Datasets track:** needs the identification results stated
   as theorems with proofs, plus the experiments.
 - **TMLR:** rolling, rigour-focused; a realistic first target if the theory is modest.
-- **ICLR 2027 or SaTML workshops:** fine for an early version; label it a workshop paper on the CV.
+- **ICLR 2027 or SaTML workshops:** fine for an early version; label it a workshop paper.
 
 No acceptance is predictable. Competitiveness at the top security venues depends on whether the
 defense re-evaluation overturns a published claim.

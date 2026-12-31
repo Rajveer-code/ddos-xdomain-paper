@@ -27,12 +27,7 @@ Read `research-opportunities/P1_MASTER_PLAN.md` in full. Then:
 3. Reuse the existing code in `src/` (load, fit_source, apply_to, divergence/ATC, metrics) — do not
    reimplement it. Put all new code under `research-opportunities/p1/` and all new results under
    `results/p1/`. Never overwrite P11's artifacts.
-4. Keep the SOP workstream (Master Plan Section 8) current: after Phase 0, write the "proposed
-   thesis" SOP sentence; after Phase 3, write the matching positive- or negative-world sentence.
-   These are deliverables even if the paper is unfinished.
-5. Respect the integrity rules (Master Plan Section 11) and the timeline (Section 10): GRE prep
-   outranks this project until 2026-11-20; applications describe P-1 as a proposed thesis with a
-   preliminary result, never as a finished paper.
+4. Respect the integrity rules (Master Plan Section 11) and the timeline (Section 10).
 
 Deliver, at the end of each phase, a short status note: what ran, the numbers with CIs, which gate
 branch you took, and what is next. If any gate routes to the fallback (Master Plan Section 9),
