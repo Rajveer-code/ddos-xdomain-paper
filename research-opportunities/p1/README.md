@@ -1,9 +1,9 @@
-# P-1 — *Hiding in the Shift*
+# A Shift Alarm Is Not a Safety Certificate: Recall Certification for Cross-Testbed Intrusion Detectors
 
 Label-free monitors do not see a cross-testbed DoS detector that is already high-confidence wrong.
 
 A defensive-security study (self-red-team of a flow-based DoS detector) built on top of P11 in this
-repository. **The manuscript is [`MANUSCRIPT.md`](MANUSCRIPT.md).** All numbers are pinned to
+repository. **Read the paper: [`p1_arxiv.pdf`](p1_arxiv.pdf)** (the same text in Markdown is [`MANUSCRIPT.md`](MANUSCRIPT.md)). All numbers are pinned to
 `results/p1/summary_p1.json` and verified by `check_numbers_p1.py`.
 
 ## Headline (full run: 5 seeds, 4 models, NetFlow v2 quartet)
@@ -35,7 +35,7 @@ repository. **The manuscript is [`MANUSCRIPT.md`](MANUSCRIPT.md).** All numbers 
 | `matrix_latent.py`, `matrix_attack.py` | full 12-pair transfer matrix (latent; adversarial) |
 | `budget_curve.py`, `tau_sensitivity.py` | query-budget and operating-point robustness |
 | `compute_lift.py`, `aggregate_p1.py` | honest latent/projected/searched decomposition; keyed summary |
-| `make_figures_p1.py` | `fig1`–`fig5` (300 dpi, colourblind-safe) |
+| `make_figures_p1.py` | `fig1`–`fig6` (300 dpi, colourblind-safe) |
 | `check_numbers_p1.py` | verifies every headline number in the manuscript against the results |
 | `STATUS.md` | on-disk ledger / resume point |
 
